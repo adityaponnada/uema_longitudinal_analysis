@@ -1,0 +1,24 @@
+# R package requirements for uEMA longitudinal analysis
+# Install with: requiRements::install("./requirements.txt")
+# Or use pacman: pacman::p_load_gh() / pacman::p_load()
+#
+# All packages below are available on CRAN.
+
+optparse
+dplyr
+plyr
+reshape2
+ggplot2
+ggpubr
+psych
+lme4
+lsr
+car
+readr
+purrr
+tidyr
+ggrepel
+cowplot
+GGally
+logger
+pacman
